@@ -1,0 +1,11 @@
+{
+  "mode": "drawer",
+  "width": 144,
+  "openWidth": 420,
+  "shift": 0,
+  "panelColor": "background",
+  "panelOpenColor": "background",
+  "currentColor": "background",
+  "focusedColor": "#e8e8e8",
+  "focusedTextColor": "#2a2a2a"
+}

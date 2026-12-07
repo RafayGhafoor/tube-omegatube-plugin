@@ -1,0 +1,16 @@
+{
+  "name": {
+    "en": "Tube",
+    "fr": "Tube",
+    "es": "Tube",
+    "cs": "Tube",
+    "ru": "Tube"
+  },
+  "description": {
+    "en": "YouTube's own TV layout: the wall of large videos, three across, with the title, the channel and the views under each one.",
+    "fr": "La disposition de YouTube sur TV : le mur de grandes vignettes, trois de front, avec le titre, la chaîne et les vues sous chacune.",
+    "es": "La disposición de YouTube en TV: el muro de vídeos grandes, tres a lo ancho, con el título, el canal y las visitas bajo cada uno.",
+    "cs": "Rozvržení YouTube na TV: zeď velkých videí, tři vedle sebe, s názvem, kanálem a zhlédnutími pod každým.",
+    "ru": "Раскладка YouTube на ТВ: стена из крупных видео, по три в ряд, с названием, каналом и просмотрами под каждым."
+  }
+}

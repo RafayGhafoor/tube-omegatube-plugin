@@ -1,0 +1,19 @@
+{
+  "wall": {
+    "base": "classic",
+    "info": "lines",
+    "focusScale": 1.1,
+    "mask": "round_mask",
+    "outline": "card_ring9.9",
+    "linesHeight": 200,
+    "linesTitleSize": 36,
+    "linesSubSize": 24
+  },
+  "wallSmall": {
+    "base": "wall",
+    "focusScale": 1.06,
+    "linesHeight": 152,
+    "linesTitleSize": 26,
+    "linesSubSize": 20
+  }
+}

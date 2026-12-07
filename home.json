@@ -1,0 +1,18 @@
+{
+  "feeds": "auto",
+  "rows": {
+    "top": 90,
+    "inset": 30,
+    "card": "wall",
+    "cardWidth": 660,
+    "cardGap": 34,
+    "rowHeight": 700,
+    "gridColumns": 3,
+    "gridCardWidth": 597,
+    "gridGap": 34,
+    "gridRowHeight": 500,
+    "gridTitledRowHeight": 560
+  },
+  "grid": { "top": 110 },
+  "tintBelowFirstRow": false
+}
